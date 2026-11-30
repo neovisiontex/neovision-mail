@@ -9,7 +9,7 @@
         <style>
             body {
                 background-color: #F0F1F3;
-                font-family: 'Helvetica Neue', 'Segoe UI', Helvetica, sans-serif;
+                font-family: 'Helvetica Neue', 'Segoe UI', Helvetica, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, sans-serif;
                 font-size: 15px;
                 line-height: 26px;
                 margin: 0;
@@ -78,10 +78,10 @@
     </head>
 <body style="background-color: #F0F1F3;">
     <div class="gutter">&nbsp;</div>
-    <div class="wrap">
+    <div class="wrap" style="word-break: keep-all; overflow-wrap: anywhere; line-break: strict;">
         <div class="header">
             {{ if ne LogoURL "" }}
-                <img src="{{ LogoURL }}" alt="Hakobu" />
+                <img src="{{ LogoURL }}" alt="株式会社ネオビジョンテックス" width="64" style="width: 64px; height: auto;" />
             {{ end }}
         </div>
 {{ end }}

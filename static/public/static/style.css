@@ -151,10 +151,15 @@ html, body {
 body {
   position: relative;
   background: var(--ik-bg);
-  font-family: "Inter", "Helvetica Neue", "Open Sans", sans-serif;
+  font-family: "Inter", "Helvetica Neue", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
   font-size: var(--ik-text-base);
   line-height: var(--ik-leading-base);
   color: var(--ik-ink-900);
+  /* 日本語を単語の途中で折り返さない（対応ブラウザのみ。非対応は従来どおり） */
+  word-break: auto-phrase;
+  line-break: strict;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
