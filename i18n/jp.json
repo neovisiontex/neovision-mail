@@ -616,7 +616,7 @@
     "subscribers.markUnsubscribed": "登録解除を設定する。",
     "subscribers.newSubscriber": "新購読者",
     "subscribers.numSelected": "選択された購読者{num}",
-    "subscribers.optinSubject": "購読確認",
+    "subscribers.optinSubject": "【ネオビジョンテックス】メールマガジン ご登録の確認",
     "subscribers.preconfirm": "購読の事前確認",
     "subscribers.preconfirmHelp": "オプトインメールを送らず全てのリスト購読を'購読済み'とする.",
     "subscribers.query": "問い合わせ",
