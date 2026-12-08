@@ -2199,3 +2199,20 @@ body.ikemen-skin {
   }
   .modal-background { backdrop-filter: none !important; }
 }
+
+/* ---------- 日本語の折り返し（語の途中で改行しない） ---------- */
+#app {
+  word-break: auto-phrase;
+  line-break: strict;
+}
+#app .table th { white-space: nowrap; }
+#app .table td {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.dashboard .kpi-breakdown li {
+  display: flex;
+  gap: .4em;
+  align-items: baseline;
+  label { flex: none; }
+}
